@@ -1,0 +1,59 @@
+# Build outputs
+release/
+bin/*.exe
+bin/*.dll
+bin/*.so
+Debug/
+Release/
+Makefile
+Makefile.Debug
+Makefile.Release
+*.o
+*.obj
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Qt
+*.pro.user
+*.pro.user.*
+.qmake.stash
+
+# Generated content (photos, videos, recordings)
+bin/photo/
+bin/video/
+bin/trancevideo/
+bin/*.db
+bin/*.png
+
+# IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Object files
+*.o
+*.obj
+
+# Qt Creator user files
+*.pro.user
+*.pro.user.*
+.qmake.stash
+
+# Build outputs
+release/
+Debug/
+Release/
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+moc_*.cpp
+moc_*.o
+qrc_*.cpp
+ui_*.h
+
+# Logs
+*.log
